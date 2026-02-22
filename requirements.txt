@@ -1,0 +1,11 @@
+torch>=2.0.0
+numpy
+scipy
+pandas
+matplotlib
+Pillow
+gradio>=4.0
+scikit-learn
+tqdm
+openpyxl
+ecg-transform==0.1.3
